@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillConnect | Admin Dashboard</title>
+    <link rel="stylesheet" href="./gitam1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Glassmorphism Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-hands-helping"></i>
+            </div>
+            <h1>QuickFix<span>ADMIN</span></h1>
+        </div>
+        
+        <nav class="menu">
+            <div class="menu-item active">
+                <i class="fas fa-chart-pie"></i>
+                <span>Dashboard</span>
+                <div class="pulse-dot"></div>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-user-shield"></i>
+                <span>Providers</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-users"></i>
+                <span>Customers</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-calendar-star"></i>
+                <span>Bookings</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-chart-network"></i>
+                <span>Analytics</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-cog"></i>
+                <span>Settings</span>
+            </div>
+        </nav>
+        
+        <div class="upgrade-card">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Plan</h3>
+            <p>Unlock advanced features</p>
+            <button>Upgrade Now</button>
+        </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="content">
+        <!-- Top Navigation Bar -->
+        <header class="topbar">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search analytics, bookings...">
+            </div>
+            
+            <div class="admin-controls">
+                <div class="notification-bell">
+                    <i class="fas fa-bell"></i>
+                    <span class="alert-count">5</span>
+                </div>
+                <div class="admin-profile">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Admin">
+                    <div class="profile-info">
+                        <h4>Alex Rivera</h4>
+                        <p>Super Admin</p>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Widgets -->
+        <section class="dashboard">
+            <h2><span>//</span> Performance Overview</h2>
+            
+            <!-- Metric Cards -->
+            <div class="metric-grid">
+                <div class="metric-card revenue">
+                    <div class="metric-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="metric-data">
+                        <h3>₹1,84,950</h3>
+                        <p>Total Revenue</p>
+                        <span class="trend positive">↑12.5%</span>
+                    </div>
+                    <div class="chart-placeholder" id="revenue-chart"></div>
+                </div>
+                
+                <div class="metric-card bookings">
+                    <div class="metric-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="metric-data">
+                        <h3>1,428</h3>
+                        <p>Total Bookings</p>
+                        <span class="trend positive">↑8.2%</span>
+                    </div>
+                    <div class="chart-placeholder" id="bookings-chart"></div>
+                </div>
+                
+                <div class="metric-card providers">
+                    <div class="metric-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="metric-data">
+                        <h3>94</h3>
+                        <p>Active Providers</p>
+                        <span class="trend negative">↓2.1%</span>
+                    </div>
+                    <div class="chart-placeholder" id="providers-chart"></div>
+                </div>
+                
+                <div class="metric-card rating">
+                    <div class="metric-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="metric-data">
+                        <h3>4.7</h3>
+                        <p>Avg. Rating</p>
+                        <span class="trend positive">↑0.3</span>
+                    </div>
+                    <div class="chart-placeholder" id="rating-chart"></div>
+                </div>
+            </div>
+
+            <!-- Data Visualization Section -->
+           <!-- Service Categories Analytics Section -->
+<div class="data-viz">
+    <div class="main-chart">
+        <div class="chart-header">
+            <h3>Service Providers by Category</h3>
+            <div class="category-filters">
+                <button class="active">All</button>
+                <button>Top Rated</button>
+                <button>Most Booked</button>
+            </div>
+        </div>
+        <div class="categories-grid">
+            <!-- Plumber Card -->
+            <div class="category-card">
+                <div class="category-icon" style="background: linear-gradient(135deg, #0984e3 0%, #74b9ff 100%);">
+                    <i class="fas fa-faucet"></i>
+                </div>
+                <div class="category-info">
+                    <h4>Plumbers</h4>
+                    <p>48 Providers</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%; background: #0984e3;"></div>
+                    </div>
+                    <span>65% of total</span>
+                </div>
+            </div>
+            
+            <!-- Electrician Card -->
+            <div class="category-card">
+                <div class="category-icon" style="background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="category-info">
+                    <h4>Electricians</h4>
+                    <p>32 Providers</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 45%; background: #6c5ce7;"></div>
+                    </div>
+                    <span>45% of total</span>
+                </div>
+            </div>
+            
+            <!-- AC Repair Card -->
+            <div class="category-card">
+                <div class="category-icon" style="background: linear-gradient(135deg, #00b894 0%, #55efc4 100%);">
+                    <i class="fas fa-snowflake"></i>
+                </div>
+                <div class="category-info">
+                    <h4>AC Repair</h4>
+                    <p>28 Providers</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 38%; background: #00b894;"></div>
+                    </div>
+                    <span>38% of total</span>
+                </div>
+            </div>
+            
+            <!-- Carpenter Card -->
+            <div class="category-card">
+                <div class="category-icon" style="background: linear-gradient(135deg, #e17055 0%, #fab1a0 100%);">
+                    <i class="fas fa-hammer"></i>
+                </div>
+                <div class="category-info">
+                    <h4>Carpenters</h4>
+                    <p>22 Providers</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 30%; background: #e17055;"></div>
+                    </div>
+                    <span>30% of total</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Keep existing Top Providers section -->
+    <div class="top-providers">
+        <h3>Top Service Providers</h3>
+        <div class="providers-list">
+            <div class="provider">
+                <div class="provider-info">
+                    <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="Provider">
+                    <div>
+                        <h4>Rajesh Kumar</h4>
+                        <p>Plumber ★4.9</p>
+                    </div>
+                </div>
+                <div class="stats">
+                    <span>128 jobs</span>
+                    <span>₹92,400</span>
+                </div>
+            </div>
+            <!-- More providers... -->
+        </div>
+    </div>
+</div>
+                        <!-- More providers -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity Table -->
+            <div class="recent-activity">
+                <div class="table-header">
+                    <h3>Recent Bookings</h3>
+                    <button class="export-btn">
+                        <i class="fas fa-file-export"></i>
+                        Export
+                    </button>
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Customer</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#BK2107</td>
+                            <td>
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                                Priya Sharma
+                            </td>
+                            <td>AC Repair</td>
+                            <td>12 Jun, 10:30 AM</td>
+                            <td>₹1,250</td>
+                            <td><span class="status completed">Completed</span></td>
+                            <td><button class="action-btn"><i class="fas fa-ellipsis-v"></i></button></td>
+                        </tr>
+                        <!-- More rows -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mini Notification Panel -->
+    <div class="notification-panel">
+        <div class="notification-header">
+            <h4>Notifications</h4>
+            <span class="close-btn">&times;</span>
+        </div>
+        <div class="notification-list">
+            <!-- Notifications would populate here via JS -->
+        </div>
+    </div>
+</body>
+</html>

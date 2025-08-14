@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Colorful Visiting Card</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+  body {
+    background: #e0f2f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+  }
+  .card {
+    width: 360px;
+    height: 220px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  /* Front side */
+  .front {
+    background: linear-gradient(135deg, #1e7d5d 30%, #2ecc71 70%);
+    color: #fff;
+    padding: 30px 25px;
+    clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+    position: relative;
+    flex: 1;
+  }
+  /* Polygon shapes decoration */
+  .front::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 140px;
+    height: 140px;
+    background: rgba(255, 255, 255, 0.15);
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+    transform: rotate(25deg);
+    border-radius: 30%;
+  }
+  .front h1 {
+    margin: 0 0 10px 0;
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+  .front p {
+    margin: 6px 0;
+    font-weight: 500;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+  }
+  .front p span {
+    margin-right: 10px;
+    font-weight: 700;
+  }
+
+  /* Back side */
+  .back {
+    background: linear-gradient(135deg, #f39c12 20%, #f1c40f 90%);
+    color: #2c3e50;
+    padding: 25px 30px;
+    flex: 1;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 80%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .back h2 {
+    margin: 0 0 15px 0;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+  }
+  .back ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .back ul li {
+    background: rgba(255,255,255,0.8);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: background 0.3s ease;
+  }
+  .back ul li:hover {
+    background: #fff;
+    color: #f39c12;
+    cursor: default;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="front">
+    <h1>Taylor [Last Name]</h1>
+    <p><span>📞</span>+91-XXXXXXXXXX</p>
+    <p><span>✉️</span>your.email@example.com</p>
+    <p><span>🌐</span>www.yourwebsite.com</p>
+    <p><span>📍</span>Your City, Your State</p>
+  </div>
+  <div class="back">
+    <h2>What We Offer</h2>
+    <ul>
+      <li>Customized Web Development</li>
+      <li>React Native Mobile Apps</li>
+      <li>AI & Machine Learning Integration</li>
+      <li>Responsive & Modern Designs</li>
+      <li>Dedicated Support & Maintenance</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>

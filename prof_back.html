@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Polygon Background</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #77c61c; /* Solid green background sampled from image */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .polygon-bg {
+      width: 90%;
+      height: 90%;
+      background: #77c61c;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="polygon-bg"></div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>carpenter</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #131111;
+      color: #e0e0e0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      /* cursor: pointer; */
+      
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 200px);
+      row-gap:20px;
+      column-gap: 163px;
+      padding:20px;
+      background-color: #3d3d3d;
+      border-radius: 10px;
+      width: 1075px;
+      
+    }
+
+    .card {
+      width: 300px;
+      height: 250px;
+      background-color: #e2dddd;
+      border: 1px solid #444;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease; 
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      cursor: pointer;
+      /* cursor: alias; */
+
+    }
+
+    .card i {
+      font-size: 120px;
+      margin-bottom: 10px;
+      color: #090707;
+      
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+      font-size: 30px;
+      color: black;
+    }
+
+    .card p {
+      margin: 3px 0;
+      font-size: 20px;
+      color: #020202;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Raki</h3>
+      <p>📞 +1 555 102 3981</p>
+      <p>📍 samrlakot</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Shankar</h3>
+      <p>📞 +91 98765 43210</p>
+      <p>📍konthalam</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Kishore</h3>
+      <p>📞 +44 7700 900123</p>
+      <p>📍 vizag</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Prasad</h3>
+      <p>📞 +34 612 345 678</p>
+      <p>📍 kakinada</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Loki</h3>
+      <p>📞 +971 50 123 4567</p>
+      <p>📍 peta</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Jaswanth</h3>
+      <p>📞 +49 176 12345678</p>
+      <p>📍 morampudi</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Krishna</h3>
+      <p>📞 +81 90 1234 5678</p>
+      <p>📍 kothakota</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Tarun</h3>
+      <p>📞 +212 600 123456</p>
+      <p>📍 peddapuram</p>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-user"></i>
+      <h3>Ramji</h3>
+      <p>📞 +1 416 555 1212</p>
+      <p>📍 peta</p>
+    </div>
+  </div>
+</body>
+</html>

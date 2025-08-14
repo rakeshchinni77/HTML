@@ -1,0 +1,66 @@
+<html>
+
+<head>
+  <title>slide</title>
+  <style>
+    body {
+      background-color: black;
+    }
+
+    .mobile-opt {
+      position: absolute;
+      left: 0px;
+      transition: left 0.5s linear;
+      width: 200px;
+      height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background-color: rgb(54, 53, 53);
+      align-items: end;
+      cursor: pointer;
+    }
+
+    .mobile-opt div {
+      padding: 10px 0px;
+      font-size: 24px;
+      border-radius: 5px;
+      color: white;
+      width: 100%;
+      border-bottom: 3px solid;
+
+    }
+
+    .mobile-opt div:hover {
+      background-color: grey;
+    }
+
+    span {
+      color: white;
+      font-size: 40px;
+      width: fit-content;
+      margin-right: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <button onclick="Open()">open</button>
+  <div class="mobile-opt">
+    <span onclick="Close()">&times;</span>
+    <div>Home</div>
+    <div>about</div>
+    <div>contact</div>
+    <div>services</div>
+  </div>
+  <script>
+    function Close() {
+      document.getElementsByClassName("mobile-opt")[0].style.left="-200px";
+    }
+    function Open() {
+      document.getElementsByClassName("mobile-opt")[0].style.left="0px";
+    }
+
+  </script>
+</body>
+
+</html>

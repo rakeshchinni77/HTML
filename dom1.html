@@ -1,0 +1,28 @@
+<html>
+
+<head>
+  <title>img</title>
+  <style>
+    body {
+      position: relative;
+      justify-content: center;
+    }
+    div {
+      width: 100px;
+      height: 100px;
+      background-color: green;
+    }
+
+  </style>
+</head>
+<body>
+  <div></div>
+  <button onclick="fun()">change the background image</button>
+  <script>
+   function fun() {
+    document.getElementsByTagName('div')[0].style.backgroundColor = 'yellow';
+   }
+  </script>
+</body>
+
+</html>
